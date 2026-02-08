@@ -1,31 +1,4 @@
 
-/* PHONE CHECKER */
-
-.phone_block {
-    background: black;
-    padding: 100px 0;
-}
-
-.inner_phone_block {
-    margin-top: 50px;
-    display: flex;
-    justify-content: space-evenly;
-    border: 1px solid var(--orange);
-    height: 300px;
-    border-radius: 20px;
-    align-items: center;
-}
-
-.form_phone {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.form_phone button {
-    width: 100%;
-    margin: 20px 0;
-}
 
 /* TAB SLIDER */
 
@@ -124,51 +97,3 @@
 }
 
 
-/*-------CONVERTER--------*/
-
-
-.converter {
-    padding: 100px 0;
-    background-color: black;
-}
-
-.inner_converter {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 30px;
-    margin-top: 50px;
-}
-
-.inner_converter > div {
-    display: flex;
-    flex-direction: column;
-}
-
-/*------WEATHER------*/
-
-.weather {
-    padding: 100px 0;
-    background-color: black;
-}
-
-.inner_weather > div {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    color: white;
-    font-size: 25px;
-}
-
-.inner_weather {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    margin-top: 20px;
-}
-
-hr {
-    width: 100%;
-}
